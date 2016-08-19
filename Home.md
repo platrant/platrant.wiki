@@ -1,0 +1,5 @@
+# Welcome to PlatRant
+PlatRant was started when @kinbiko made a post on the DevRant app. The post was a rant about the struggles and frustration of trying to get into Game Development without a place to gain experience first. From there @burtybob and @Trey50Daniel replied and so PlatRant was born. The first release came just a week later.
+
+We are a community driven and developed game based around the DevRant app. Our hope is that while we continue to expand upon the game and gain further experience we can welcome new members to the team and help them gain experience with game development, Unity and C#. If you are interested in helping out please pop by the Discord Chat server and introduce yourselves.  
+If you aren't a developer then you need not wrry as we are always on the lookout for help in other areas around the game as well, such as Level Design, GFX, SFX and feature ideas. While we are developing to gain experience we are very keen to hear from our players about what they would like to see.
